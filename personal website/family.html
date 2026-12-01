@@ -1,0 +1,202 @@
+
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family | Nur Aina Syuhada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">NAS.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="family.html" class="active">Family</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Family Hero -->
+    <section class="family-hero">
+        <p class="section-label">THE PEOPLE BEHIND MY JOURNEY</p>
+        <h1>My <span>Family</span></h1>
+        <p>
+            Behind every journey is a family who provides love,
+            encouragement and endless support.
+        </p>
+    </section>
+
+    <!-- Family Introduction -->
+    <main class="family-main">
+
+        <section class="family-intro">
+            <div class="family-intro-image">
+                <img src="family.jpg" alt="My family">
+            </div>
+
+            <div class="family-intro-text">
+                <p class="section-label">MY GREATEST BLESSING</p>
+                <h2>Where Life Begins and Love Never Ends.</h2>
+
+                <p>
+                    My family is one of the most important parts of my life.
+                    They have always been a source of love, motivation
+                    and encouragement throughout my journey.
+                </p>
+
+                <p>
+                    Their support inspires me to keep learning,
+                    growing and working towards my dreams.
+                </p>
+            </div>
+        </section>
+
+        <!-- Family Members -->
+        <section class="family-members">
+            <div class="family-heading">
+                <p class="section-label">THE ONES I CHERISH</p>
+                <h2>Meet My Family</h2>
+                <p>The people who make every moment meaningful.</p>
+            </div>
+
+            <div class="family-grid">
+
+                <div class="family-card">
+                    <img src="father.jpg" alt="My father">
+                    <div class="family-card-content">
+                        <p class="family-role">FATHER</p>
+                        <h3>My Father</h3>
+                        <p>A source of guidance, strength and inspiration.</p>
+                    </div>
+                </div>
+
+                <div class="family-card">
+                    <img src="mother.jpg" alt="My mother">
+                    <div class="family-card-content">
+                        <p class="family-role">MOTHER</p>
+                        <h3>My Mother</h3>
+                        <p>A symbol of love, care and endless support.</p>
+                    </div>
+                </div>
+
+                <div class="family-card">
+                    <img src="siblings.jpg" alt="My siblings">
+                    <div class="family-card-content">
+                        <p class="family-role">SIBLINGS</p>
+                        <h3>My Siblings</h3>
+                        <p>My companions in creating unforgettable memories.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Family Moments -->
+        <section class="family-moments">
+            <div class="family-heading">
+                <p class="section-label">LITTLE MOMENTS, BIG MEMORIES</p>
+                <h2>Our Family Moments</h2>
+                <p>A collection of memories that I will always treasure.</p>
+            </div>
+
+            <div class="family-gallery">
+                <img src="images/family1.jpg" alt="Family moment 1">
+                <img src="images/family2.jpg" alt="Family moment 2">
+                <img src="images/family3.jpg" alt="Family moment 3">
+                <img src="images/family4.jpg" alt="Family moment 4">
+		
+<div class="family-photo">
+    <img src="images/family5.jpg" alt="Family Moment 5">
+</div>
+
+<div class="family-photo">
+    <img src="images/family6.jpg" alt="Family Moment 6">
+</div>
+
+<div class="family-photo">
+    <img src="images/family7.jpg" alt="Family Moment 7">
+</div>
+
+<div class="family-photo">
+    <img src="images/family8.jpg" alt="Family Moment 8">
+</div>
+
+            </div>
+        </section>
+
+        <!-- Special Note -->
+        <section class="family-note">
+            <p class="section-label">WITH LOVE AND GRATITUDE</p>
+            <h2>My Forever Support System.</h2>
+
+            <p>
+                No matter where life takes me, my family will always
+                be my home, my strength and my greatest source of happiness.
+                I am truly grateful for everything they have done for me.
+            </p>
+
+            <span>With Love, Aina ♡</span>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Nur Aina Syuhada. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Image Lightbox -->
+    <div class="lightbox" id="imageLightbox">
+        <button class="lightbox-close" id="closeLightbox"
+            aria-label="Close image">&times;</button>
+        <img src="" alt="Enlarged family image" id="lightboxImage">
+    </div>
+
+    <script>
+        const familyImages = document.querySelectorAll(
+            ".family-intro-image img, .family-card img, .family-gallery img"
+        );
+
+        const lightbox = document.getElementById("imageLightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+        const closeButton = document.getElementById("closeLightbox");
+
+        familyImages.forEach(function(image) {
+            image.addEventListener("click", function() {
+                lightboxImage.src = this.src;
+                lightboxImage.alt = this.alt;
+                lightbox.classList.add("active");
+            });
+        });
+
+        closeButton.addEventListener("click", function() {
+            lightbox.classList.remove("active");
+        });
+
+        lightbox.addEventListener("click", function(event) {
+            if (event.target === lightbox) {
+                lightbox.classList.remove("active");
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape") {
+                lightbox.classList.remove("active");
+            }
+        });
+    </script>
+
+</body>
+</html>
